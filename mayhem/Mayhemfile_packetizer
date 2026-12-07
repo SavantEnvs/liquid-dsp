@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: packetizer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/packetizer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_packetizer
+    libfuzzer: true
+    timeout: 5

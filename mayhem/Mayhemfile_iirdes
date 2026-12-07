@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: iirdes
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/iirdes/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_iirdes
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: fec-decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fec-decode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fec_decode
+    libfuzzer: true
+    timeout: 5

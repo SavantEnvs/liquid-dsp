@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: modem
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/modem/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_modem
+    libfuzzer: true
+    timeout: 5

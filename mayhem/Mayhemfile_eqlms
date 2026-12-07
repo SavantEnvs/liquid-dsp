@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: eqlms
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/eqlms/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_eqlms
+    libfuzzer: true
+    timeout: 5

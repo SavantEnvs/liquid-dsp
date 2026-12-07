@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: poly-findroots
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/poly-findroots/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_poly_findroots
+    libfuzzer: true
+    timeout: 5

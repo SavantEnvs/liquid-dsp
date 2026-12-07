@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: firfarrow
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/firfarrow/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_firfarrow
+    libfuzzer: true
+    timeout: 5
