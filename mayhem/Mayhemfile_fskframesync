@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: fskframesync
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fskframesync/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fskframesync
+    libfuzzer: true
+    timeout: 5

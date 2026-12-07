@@ -1,0 +1,9 @@
+project: savantenvs/liquid-dsp
+target: bpacketsync
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bpacketsync/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bpacketsync
+    libfuzzer: true
+    timeout: 5
